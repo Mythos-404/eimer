@@ -1,12 +1,12 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "description": "Ultra-low-idle-footprint multi-threaded desktop downloader built with Rust and GPUI, natively compatible with Aria2 JSON-RPC 2.0",
     "homepage": "https://github.com/Mythos-404/PurrDL",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Mythos-404/PurrDL/releases/download/v0.2.0/purrdl-v0.2.0-x86_64-pc-windows-msvc.zip",
-            "hash": "68b523296e3f68d2b07855a3f59b3b32950aecfd3e5dc3da0810e8c8bb5afb0e"
+            "url": "https://github.com/Mythos-404/PurrDL/releases/download/v0.3.0/purrdl-v0.3.0-x86_64-pc-windows-msvc.zip",
+            "hash": "388f60b8a83ef4610195eb645839eecb20ce45fb30354492a27306f491c9bcfc"
         }
     },
     "bin": "purrdl.exe",
